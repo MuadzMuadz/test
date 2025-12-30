@@ -1,0 +1,25 @@
+{
+	"nodes":[
+		{"id":"6f00afd31b14d791","type":"text","text":"DGES","x":515,"y":-90,"width":250,"height":60},
+		{"id":"0ed08d653a220e2f","type":"text","text":"SWAL","x":195,"y":-90,"width":250,"height":60},
+		{"id":"5cb5daf4bc516ca2","type":"text","text":"CHEW","x":-126,"y":-90,"width":250,"height":60},
+		{"id":"facd847644f39782","type":"text","text":"MARK","x":-765,"y":-90,"width":250,"height":60},
+		{"id":"654a8ad9bcc9da91","type":"text","text":"BITE","x":-441,"y":-90,"width":250,"height":60},
+		{"id":"4e9ae999ac94ac33","type":"text","text":"Marking = select/flag","x":-765,"y":30,"width":250,"height":60},
+		{"id":"08bb752f10e737c0","type":"text","text":"Biting = add/pick up","x":-441,"y":30,"width":250,"height":60},
+		{"id":"de4131072e41e249","type":"text","text":"Chewing = evaluate","x":-126,"y":30,"width":250,"height":60},
+		{"id":"89884797713a957a","type":"text","text":"Swallowing = commit","x":195,"y":30,"width":250,"height":60},
+		{"id":"02ea41db06e0960b","type":"text","text":"Digesting = process","x":515,"y":30,"width":250,"height":60}
+	],
+	"edges":[
+		{"id":"c68a6fa5be950c76","fromNode":"6f00afd31b14d791","fromSide":"bottom","toNode":"02ea41db06e0960b","toSide":"top"},
+		{"id":"f82326f937bb1900","fromNode":"0ed08d653a220e2f","fromSide":"right","toNode":"6f00afd31b14d791","toSide":"left"},
+		{"id":"a74c25309366d01b","fromNode":"0ed08d653a220e2f","fromSide":"bottom","toNode":"89884797713a957a","toSide":"top"},
+		{"id":"36a708f0b117b509","fromNode":"5cb5daf4bc516ca2","fromSide":"right","toNode":"0ed08d653a220e2f","toSide":"left"},
+		{"id":"a12c7cbf81118e85","fromNode":"5cb5daf4bc516ca2","fromSide":"bottom","toNode":"de4131072e41e249","toSide":"top"},
+		{"id":"d021735cab771810","fromNode":"654a8ad9bcc9da91","fromSide":"right","toNode":"5cb5daf4bc516ca2","toSide":"left"},
+		{"id":"dc2686b483c0d3d6","fromNode":"facd847644f39782","fromSide":"right","toNode":"654a8ad9bcc9da91","toSide":"left"},
+		{"id":"34349a7dc85990be","fromNode":"facd847644f39782","fromSide":"bottom","toNode":"4e9ae999ac94ac33","toSide":"top"},
+		{"id":"2c0d9c6a085276ca","fromNode":"654a8ad9bcc9da91","fromSide":"bottom","toNode":"08bb752f10e737c0","toSide":"top"}
+	]
+}

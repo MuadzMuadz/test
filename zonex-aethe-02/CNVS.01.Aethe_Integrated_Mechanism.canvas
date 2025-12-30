@@ -1,0 +1,29 @@
+{
+	"nodes":[
+		{"id":"d6aaedbcd3bae85a","type":"text","text":"IMO-B","x":-292,"y":-270,"width":85,"height":60,"color":"2"},
+		{"id":"957bd82c5e278efc","type":"text","text":"IMO-C","x":-292,"y":-170,"width":85,"height":60,"color":"2"},
+		{"id":"4c08c2bfd8f96996","type":"text","text":"IMO-A","x":-292,"y":-370,"width":85,"height":60,"color":"2"},
+		{"id":"752e0f69914782c1","type":"text","text":"BLOG-A","x":-87,"y":-370,"width":100,"height":260,"color":"3"},
+		{"id":"e3c95bce4f6a52b0","type":"text","text":"BLOG-B","x":53,"y":-370,"width":100,"height":260,"color":"3"},
+		{"id":"9e2716db09af9944","type":"text","text":"BLOG-C","x":193,"y":-370,"width":100,"height":260,"color":"3"},
+		{"id":"467858a33dcd32da","type":"text","text":"CASE-A","x":-87,"y":-10,"width":380,"height":60,"color":"6"},
+		{"id":"259e6a10a5548869","type":"text","text":"IMO-N","x":-87,"y":150,"width":100,"height":60,"color":"1"},
+		{"id":"37a0e5b8fd8b6746","type":"text","text":"IMO-N","x":53,"y":150,"width":100,"height":60,"color":"1"},
+		{"id":"6712c97b02fd5844","type":"text","text":"IMO-N","x":193,"y":150,"width":100,"height":60,"color":"1"},
+		{"id":"2dca5299a2e64179","type":"text","text":"BLOG-N","x":-87,"y":310,"width":380,"height":60,"color":"1"}
+	],
+	"edges":[
+		{"id":"b1aaa2aaba47beb1","fromNode":"d6aaedbcd3bae85a","fromSide":"right","toNode":"752e0f69914782c1","toSide":"left","label":"EATN"},
+		{"id":"2e028112301cccd4","fromNode":"957bd82c5e278efc","fromSide":"right","toNode":"752e0f69914782c1","toSide":"left"},
+		{"id":"7bef1e239aad4c62","fromNode":"4c08c2bfd8f96996","fromSide":"right","toNode":"752e0f69914782c1","toSide":"left"},
+		{"id":"1e3ce9c088335f8e","fromNode":"752e0f69914782c1","fromSide":"bottom","toNode":"467858a33dcd32da","toSide":"top"},
+		{"id":"afc2031a7ba1c9f0","fromNode":"e3c95bce4f6a52b0","fromSide":"bottom","toNode":"467858a33dcd32da","toSide":"top","label":"EATN"},
+		{"id":"4c55d69043324379","fromNode":"9e2716db09af9944","fromSide":"bottom","toNode":"467858a33dcd32da","toSide":"top"},
+		{"id":"acf54a7024098e91","fromNode":"467858a33dcd32da","fromSide":"bottom","toNode":"259e6a10a5548869","toSide":"top"},
+		{"id":"dc49a88efcbe251e","fromNode":"467858a33dcd32da","fromSide":"bottom","toNode":"37a0e5b8fd8b6746","toSide":"top","label":"EATN"},
+		{"id":"253e569c593c14a8","fromNode":"467858a33dcd32da","fromSide":"bottom","toNode":"6712c97b02fd5844","toSide":"top"},
+		{"id":"0e2804934ed76340","fromNode":"259e6a10a5548869","fromSide":"bottom","toNode":"2dca5299a2e64179","toSide":"top"},
+		{"id":"2cccf44a117c007f","fromNode":"37a0e5b8fd8b6746","fromSide":"bottom","toNode":"2dca5299a2e64179","toSide":"top","label":"EATN"},
+		{"id":"e588e91628a76da1","fromNode":"6712c97b02fd5844","fromSide":"bottom","toNode":"2dca5299a2e64179","toSide":"top"}
+	]
+}
